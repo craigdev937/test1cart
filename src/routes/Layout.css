@@ -1,0 +1,15 @@
+.app__root {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+.app__main {
+    padding-inline: var(--space);
+    padding-block: var(--space);
+    display: flex;
+    justify-content: center;
+}
+
+
+
